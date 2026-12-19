@@ -26,7 +26,7 @@
 <!-- About Me -->
 <h3 align="center">👤 About me</h3>
 
-<img align="right" src="assets/𝘔𝘪𝘺𝘢𝘮𝘰𝘵𝘰%20𝘔𝘶𝘴𝘢𝘴𝘩𝘪.jpg" alt="portrait" width="220" />
+<img align="right" src="assets/𝘔𝘪𝘺𝘢𝘮𝘰𝘵𝘰%20𝘔𝘶𝘴𝘢𝘴𝘩𝘪.jpg" alt="portrait" width="210" />
 
 <p align="left">
 Hello there, I’m <b>bleedZzzz</b><br/>
