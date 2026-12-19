@@ -1,6 +1,6 @@
 <!-- Header -->
 <div align="center">
-  <img src="assets/_Welcome to my profile.png" alt="Welcome to my profile" style="width:100%;height:260px;object-fit:cover;object-position:left bottom;border-radius:6px;filter:contrast(125%) saturate(110%) drop-shadow(0 8px 24px rgba(0,0,0,0.35));image-rendering: -webkit-optimize-contrast;" />
+  <img src="assets/_Welcome to my profile.png" alt="Welcome to my profile" style="width:100%;height:280px;object-fit:cover;object-position:left bottom;border-radius:6px;filter:contrast(125%) saturate(110%) drop-shadow(0 8px 24px rgba(0,0,0,0.35));image-rendering: -webkit-optimize-contrast;" />
 </div>
 
 <br/>
