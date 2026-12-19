@@ -78,6 +78,6 @@ and learning by doing.
     <img src="https://streak-stats.demolab.com?user=bleedZzzz&background=0D1117&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=8B949E" height="175" alt="bleedZzzz's GitHub Streak" />
   </p>
   <p>
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=bleedZzzz&bg_color=0D1117&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=30363D&title_color=FFFFFF&custom_title=bleedZzzz's%20Contribution%20Graph" width="100%" alt="Activity Graph" />
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=bleedZzzz&bg_color=0D1117&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=30363D&title_color=FFFFFF&custom_title=bleedZzzz's%20Contribution%20Graph" width="100%" alt="Activity Graph" />
   </p>
 </div>
