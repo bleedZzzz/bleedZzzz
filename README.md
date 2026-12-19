@@ -13,11 +13,8 @@
   <a href="mailto:YOUR_EMAIL@gmail.com">
     <img src="https://img.shields.io/badge/GMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <a href="https://codeforces.com/profile/YOUR_CODEFORCES">
-    <img src="https://img.shields.io/badge/CODEFORCES-0D1117?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
-  </a>
-  <a href="https://www.codechef.com/users/YOUR_CODECHEF">
-    <img src="https://img.shields.io/badge/CODECHEF-0D1117?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" />
+  <a href="https://x.com/YOUR_X">
+    <img src="https://img.shields.io/badge/X-0D1117?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
 </div>
 
